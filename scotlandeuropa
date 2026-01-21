@@ -1,0 +1,109 @@
+{
+    "title": "https://www.scotlandeuropa.com/news-resourcesRecording 21/01/2026 at 12:47:12",
+    "steps": [
+        {
+            "type": "setViewport",
+            "width": 758,
+            "height": 843,
+            "deviceScaleFactor": 1,
+            "isMobile": false,
+            "hasTouch": false,
+            "isLandscape": false
+        },
+        {
+            "type": "navigate",
+            "url": "https://www.scotlandeuropa.com/news-resources",
+            "assertedEvents": [
+                {
+                    "type": "navigation",
+                    "url": "https://www.scotlandeuropa.com/news-resources",
+                    "title": "News & Resources - Scotland Europa"
+                }
+            ]
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Load more",
+                    "aria/[role=\"generic\"]"
+                ],
+                [
+                    "div.pagination-help-section span"
+                ],
+                [
+                    "xpath///*[@id=\"content\"]/div/div[3]/div/button/span"
+                ],
+                [
+                    "pierce/div.pagination-help-section span"
+                ],
+                [
+                    "text/Load more"
+                ]
+            ],
+            "offsetY": 16.671875,
+            "offsetX": 69.28125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Load more"
+                ],
+                [
+                    "div.pagination-help-section button"
+                ],
+                [
+                    "xpath///*[@id=\"content\"]/div/div[3]/div/button"
+                ],
+                [
+                    "pierce/div.pagination-help-section button"
+                ]
+            ],
+            "offsetY": 46.015625,
+            "offsetX": 106.28125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Load more"
+                ],
+                [
+                    "div.pagination-help-section button"
+                ],
+                [
+                    "xpath///*[@id=\"content\"]/div/div[3]/div/button"
+                ],
+                [
+                    "pierce/div.pagination-help-section button"
+                ]
+            ],
+            "offsetY": 54.359375,
+            "offsetX": 117.28125
+        },
+        {
+            "type": "click",
+            "target": "main",
+            "selectors": [
+                [
+                    "aria/Load more"
+                ],
+                [
+                    "div.pagination-help-section button"
+                ],
+                [
+                    "xpath///*[@id=\"content\"]/div/div[3]/div/button"
+                ],
+                [
+                    "pierce/div.pagination-help-section button"
+                ]
+            ],
+            "offsetY": 11.703125,
+            "offsetX": 85.28125
+        }
+    ]
+}
